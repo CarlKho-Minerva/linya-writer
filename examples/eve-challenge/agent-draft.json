@@ -1,0 +1,62 @@
+{
+ "title": "Linya Writer Eve Builder Challenge Demo",
+ "note": "Carl introducing Linya Writer, demonstrating script generation, and revealing the meta script twist.",
+ "segments": [
+  {
+   "id": "intro-1",
+   "group": "intro",
+   "camera": true,
+   "len": 8.4,
+   "note": "Carl on camera introducing the challenge of video scripting.",
+   "text": "I record a lot of demo and challenge videos, but writing the script was always the part that slowed me down."
+  },
+  {
+   "id": "intro-2",
+   "group": "intro",
+   "camera": true,
+   "len": 7.6,
+   "note": "Carl explaining the solution built with Eve.",
+   "text": "So I built Linya Writer with Eve to turn any web page into a ready to record video script."
+  },
+  {
+   "id": "demo-1",
+   "group": "demo",
+   "camera": false,
+   "len": 8.4,
+   "note": "Terminal showing the CLI command running and agent fetching eve.dev/challenge using web_fetch.",
+   "text": "You give it a link or a prompt, and the agent reads the page and crafts short lines formatted for recording."
+  },
+  {
+   "id": "demo-2",
+   "group": "demo",
+   "camera": false,
+   "len": 6.8,
+   "note": "Linya app displaying the formatted lines under the camera view.",
+   "text": "Every line is capped at forty five words with clear group tags so the video stays organized."
+  },
+  {
+   "id": "reveal-1",
+   "group": "reveal",
+   "camera": true,
+   "len": 8,
+   "note": "Carl back on camera revealing the twist.",
+   "text": "In fact, the script I am reading right now was written by Linya Writer directly from the Eve challenge page."
+  },
+  {
+   "id": "reveal-2",
+   "group": "reveal",
+   "camera": true,
+   "len": 8,
+   "note": "Carl showing the read aloud workflow.",
+   "text": "I just hit Space to accept a take and R to redo it, so recording this took under a minute."
+  },
+  {
+   "id": "close-1",
+   "group": "close",
+   "camera": true,
+   "len": 6.8,
+   "note": "Carl closing with CTA.",
+   "text": "The code is public on GitHub, so you can build your next video with Linya Writer today."
+  }
+ ]
+}

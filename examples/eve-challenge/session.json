@@ -1,0 +1,62 @@
+{
+ "title": "eve Builder Challenge: Linya Writer demo",
+ "note": "Drafted by Linya Writer from eve.dev/challenge, then edited by hand and voice-passed. Film the demo lines as a screen recording.",
+ "segments": [
+  {
+   "id": "intro-1",
+   "group": "intro",
+   "camera": true,
+   "len": 8.4,
+   "note": "On camera.",
+   "text": "I record a lot of demo and application videos, and the part that always slowed me down was writing the script."
+  },
+  {
+   "id": "intro-2",
+   "group": "intro",
+   "camera": true,
+   "len": 6.4,
+   "note": "On camera.",
+   "text": "So I built Linya Writer with eve. It writes a script you can record straight away."
+  },
+  {
+   "id": "demo-1",
+   "group": "demo",
+   "camera": false,
+   "len": 9.2,
+   "note": "Screen: the terminal running npm run write with eve.dev/challenge, the agent fetching the page, then the reply.",
+   "text": "You give it a link or a prompt. The agent reads the page and writes short lines you can read in one breath."
+  },
+  {
+   "id": "demo-2",
+   "group": "demo",
+   "camera": false,
+   "len": 8.8,
+   "note": "Screen: the new script showing up in Linya, line by line.",
+   "text": "If a line is over forty five words, it gets sent back to be split, so nothing scrolls while I'm reading it."
+  },
+  {
+   "id": "reveal-1",
+   "group": "reveal",
+   "camera": true,
+   "len": 7.6,
+   "note": "Back on camera.",
+   "text": "Here's the fun part. Linya Writer drafted the script I'm reading right now, straight from the eve challenge page."
+  },
+  {
+   "id": "reveal-2",
+   "group": "reveal",
+   "camera": true,
+   "len": 9.2,
+   "note": "On camera.",
+   "text": "I'm reading it in Linya, my own recorder. Space saves a take, R redoes it, and the newest take of each line wins."
+  },
+  {
+   "id": "close-1",
+   "group": "close",
+   "camera": true,
+   "len": 6.8,
+   "note": "On camera.",
+   "text": "The code is public on GitHub. Give it your next challenge page and see what it writes."
+  }
+ ]
+}

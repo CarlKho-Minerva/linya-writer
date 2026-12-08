@@ -12,9 +12,12 @@
     "dev": "eve dev",
     "eval": "eve eval",
     "start": "eve start",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "write": "node bin/write.mjs",
+    "test": "node --test test/"
   },
   "dependencies": {
+    "@ai-sdk/openai-compatible": "^3.0.100",
     "@vercel/connect": "2.9.2",
     "ai": "^7.0.172",
     "eve": "^1.10.0",
@@ -22,10 +25,11 @@
   },
   "devDependencies": {
     "@types/node": "26.x",
+    "just-bash": "^3.6.2",
     "typescript": "7.0.2"
   },
   "engines": {
     "node": "26.x"
-  }
-
+  },
+  "description": "An eve agent that turns a link into a script you can record line by line."
 }
